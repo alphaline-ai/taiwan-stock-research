@@ -14993,5 +14993,188 @@
         "revenue_growth": 2.782
       }
     }
+  },
+  {
+    "snapshot_date": "2026-12-14",
+    "timestamp": "2026-12-14T15:00:29.759808+00:00",
+    "kind": "weekly",
+    "prices": {
+      "ASML": {
+        "price": 1317.83,
+        "currency": "USD",
+        "market_cap": 507915042816,
+        "forward_pe": 20.59,
+        "trailing_pe": 32.52,
+        "peg_ratio": 1.5,
+        "eps_ttm": 40.52,
+        "eps_forward": 64.01427,
+        "revenue_growth": 0.552
+      },
+      "AMAT": {
+        "price": 306.23,
+        "currency": "USD",
+        "market_cap": 243023347712,
+        "forward_pe": 12.3,
+        "trailing_pe": 24.27,
+        "peg_ratio": 1.69,
+        "eps_ttm": 12.62,
+        "eps_forward": 24.89535,
+        "revenue_growth": 0.531
+      },
+      "LRCX": {
+        "price": 182.55,
+        "currency": "USD",
+        "market_cap": 228036165632,
+        "forward_pe": 14.87,
+        "trailing_pe": 27.21,
+        "peg_ratio": 1.53,
+        "eps_ttm": 6.71,
+        "eps_forward": 12.2724,
+        "revenue_growth": 0.544
+      },
+      "KLAC": {
+        "price": 141.75,
+        "currency": "USD",
+        "market_cap": 184688410624,
+        "forward_pe": 19.99,
+        "trailing_pe": 35.53,
+        "peg_ratio": 2.01,
+        "eps_ttm": 3.99,
+        "eps_forward": 7.09214,
+        "revenue_growth": 0.289
+      },
+      "2330.TW": {
+        "price": 2050.0,
+        "currency": "TWD",
+        "market_cap": 53161351970816,
+        "forward_pe": 13.67,
+        "trailing_pe": 21.03,
+        "peg_ratio": 0.59,
+        "eps_ttm": 97.47,
+        "eps_forward": 149.95303,
+        "revenue_growth": 0.509
+      },
+      "2454.TW": {
+        "price": 3450.0,
+        "currency": "TWD",
+        "market_cap": 5510098059264,
+        "forward_pe": 22.31,
+        "trailing_pe": 55.47,
+        "peg_ratio": 107.21,
+        "eps_ttm": 62.2,
+        "eps_forward": 154.6685,
+        "revenue_growth": 0.183
+      },
+      "2303.TW": {
+        "price": 82.5,
+        "currency": "TWD",
+        "market_cap": 1036700024832,
+        "forward_pe": 11.25,
+        "trailing_pe": 12.31,
+        "peg_ratio": 0.96,
+        "eps_ttm": 6.7,
+        "eps_forward": 7.33399,
+        "revenue_growth": 0.256
+      },
+      "3711.TW": {
+        "price": 504.0,
+        "currency": "TWD",
+        "market_cap": 2225234247680,
+        "forward_pe": 14.85,
+        "trailing_pe": 31.34,
+        "peg_ratio": 1.79,
+        "eps_ttm": 16.08,
+        "eps_forward": 33.93539,
+        "revenue_growth": 0.448
+      },
+      "3037.TW": {
+        "price": 605.0,
+        "currency": "TWD",
+        "market_cap": 993908031488,
+        "forward_pe": 13.89,
+        "trailing_pe": 30.27,
+        "peg_ratio": 1.27,
+        "eps_ttm": 19.99,
+        "eps_forward": 43.55709,
+        "revenue_growth": 0.549
+      },
+      "2383.TW": {
+        "price": 3660.0,
+        "currency": "TWD",
+        "market_cap": 1311454789632,
+        "forward_pe": 13.02,
+        "trailing_pe": 39.23,
+        "peg_ratio": 0.87,
+        "eps_ttm": 93.29,
+        "eps_forward": 281.20517,
+        "revenue_growth": 1.421
+      },
+      "3443.TW": {
+        "price": 5985.0,
+        "currency": "TWD",
+        "market_cap": 802055847936,
+        "forward_pe": 41.38,
+        "trailing_pe": 121.1,
+        "peg_ratio": 3.55,
+        "eps_ttm": 49.42,
+        "eps_forward": 144.62244,
+        "revenue_growth": 1.177
+      },
+      "000660.KS": {
+        "price": 1191000.0,
+        "currency": "KRW",
+        "market_cap": 839861393162240,
+        "forward_pe": 2.23,
+        "trailing_pe": null,
+        "peg_ratio": 0.05,
+        "eps_ttm": null,
+        "eps_forward": null,
+        "revenue_growth": 3.279
+      },
+      "005930.KS": {
+        "price": 175500.0,
+        "currency": "KRW",
+        "market_cap": 1142843284389888,
+        "forward_pe": 2.32,
+        "trailing_pe": null,
+        "peg_ratio": 0.13,
+        "eps_ttm": null,
+        "eps_forward": null,
+        "revenue_growth": 1.269
+      },
+      "MU": {
+        "price": 798.22,
+        "currency": "USD",
+        "market_cap": 906097459200,
+        "forward_pe": 3.93,
+        "trailing_pe": 10.74,
+        "peg_ratio": 0.14,
+        "eps_ttm": 74.33,
+        "eps_forward": 202.98215,
+        "revenue_growth": 3.793
+      },
+      "2409.TW": {
+        "price": 21.7,
+        "currency": "TWD",
+        "market_cap": 163772055552,
+        "forward_pe": 82.52,
+        "trailing_pe": 271.25,
+        "peg_ratio": 18.24,
+        "eps_ttm": 0.08,
+        "eps_forward": 0.26297,
+        "revenue_growth": -0.043
+      },
+      "2344.TW": {
+        "price": 96.4,
+        "currency": "TWD",
+        "market_cap": 433800019968,
+        "forward_pe": 1.92,
+        "trailing_pe": 6.3,
+        "peg_ratio": 0.14,
+        "eps_ttm": 15.31,
+        "eps_forward": 50.22206,
+        "revenue_growth": 2.782
+      }
+    }
   }
 ]
