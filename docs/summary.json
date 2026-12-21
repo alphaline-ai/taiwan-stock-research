@@ -1,17 +1,17 @@
 {
-  "report_date": "2026-12-14",
-  "data_as_of": "2026-12-14",
+  "report_date": "2026-12-21",
+  "data_as_of": "2026-12-21",
   "total_stocks": 16,
   "summary_cards": {
-    "equip_fpe": 16.9375,
-    "dram_fpe": 2.8266666666666667,
-    "tw_dram_fpe": 42.22,
-    "pe_ratio": 5.992040094339623
+    "equip_fpe": 18.3075,
+    "dram_fpe": 2.9066666666666667,
+    "tw_dram_fpe": 44.38,
+    "pe_ratio": 6.2984518348623855
   },
   "signals": [
-    "📊 設備/DRAM PE Ratio ↓ 5.99x (週變動 -0.39)",
-    "🟠 台灣 DRAM 溢價 1394%（罕見訊號）",
-    "💎 TSMC 週漲跌 ↓ -4.2% (NT$2050)",
+    "📊 設備/DRAM PE Ratio ↑ 6.30x (週變動 +0.31)",
+    "🟠 台灣 DRAM 溢價 1427%（罕見訊號）",
+    "💎 TSMC 週漲跌 ↑ +7.1% (NT$2195)",
     "📥 本週成功取得 16 檔即時報價，其中 16 檔有 Forward PE 數據"
   ]
 }
